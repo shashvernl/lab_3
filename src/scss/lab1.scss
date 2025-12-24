@@ -1,0 +1,231 @@
+
+
+
+$border-color: grey;
+$shadow-color: rgba(0, 0, 0, 0.1);
+$background-color: #21005A;
+$logo-color: white;
+$card-color: #8351D9;
+$primary-color: #bba4f1;
+$black: #000;
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif !important;
+}
+
+// .container{
+//     display: grid;
+//     grid-template-columns: repeat(3, 2fr);
+//     gap: 20px;
+// }
+
+.icon-navbar{
+    font-size: 2.5rem;
+    color: white;
+    line-height: 1;
+    transition: all 0.4s ease;
+}
+
+.icon-navbar:hover {
+  transform: rotate(360deg) scale(1.2);
+  color: #ffd700; /* Золотой при hover */
+  filter: drop-shadow(0 0 10px rgba(255, 215, 0, 0.8));
+}
+
+.logo{
+    display: inline-flex;
+    gap: 20px;
+    width: 50%;
+    align-items: center;
+}
+
+h4{
+    font-weight: 300;
+    color: $logo-color;
+}
+
+.main-header-container{
+    width: 1040px;
+    margin: auto;
+        display: flex;
+    justify-content: space-between;
+}
+
+
+
+.main-container{
+    width:1040px;
+    margin:auto;
+}
+
+
+.header{
+    background-color: $background-color;
+    display: flex;
+    justify-content: space-between;
+}
+
+.logo img{
+    width: 60px;
+    height: 100%;
+    vertical-align: middle;
+
+}
+
+body{
+    font-family: 'Inter',  sans-serif;
+}
+
+.card{
+    padding: 15px;
+    border-radius: 15px;
+    border: solid 1px;
+    border-color: $border-color;
+    width: 100% !important;
+    box-shadow: 0 4px 10px $shadow-color;
+    position: relative;
+    background-color: $card-color;
+    width: 100% !important;
+    margin: 0 !important;
+    width: 100% !important;
+  margin: 0 !important;
+    img{
+        width: 100%;
+        text-align: center;
+        height: 400px;
+        object-fit: cover;
+        border-radius: 10px;
+    }
+    min-width:300px;
+}
+
+@for $i from 1 through 6 {
+    .card:nth-child(#{$i}) {
+        background-color: rgba($card-color, 0.9 - ($i * 0.1));
+    }
+}
+
+h3{
+    height: 44px;
+}
+.footer{
+    border-top: solid $border-color 1px;
+    margin: 20px 0;
+    padding:30px;
+}
+
+.footer h2{
+    font-weight: 300;
+    font-size: 18px;
+    margin:0px;
+}
+
+.footer-container{
+    display: flex;
+    gap: 15px;
+    width: fit-content;
+}
+
+.main-footer-container{
+    width: 1040px;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+}
+
+.footer-container img{
+    width: 30px;
+    height: 30px;
+}
+
+.caption{
+    position: absolute;
+    top: 30px;
+    left: 30px;
+    background-color: $background-color;
+    color: $logo-color;
+    padding: 8px 15px;
+    border-radius: 5px;
+    font-weight: 600;
+    font-size: 14px;
+}
+
+.button{
+  width: 100px;
+  font-size: 15px;
+  background-color: $logo-color;
+  color: $background-color;
+  border-radius: 5px;
+}
+
+/* Bootstrap переопределения - ДОБАВЬ В КОНЕЦ lab1.css */
+.bootstrap-container {
+  display: flex !important;  /* Возвращаем Bootstrap контейнеру норм стили */
+}
+
+.card {
+  min-width: 0 !important;  /* Убираем фиксированную ширину */
+  width: 100% !important;
+  margin: 0 !important;
+}
+
+.row {
+  display: flex !important;  /* Гарантируем flex для row */
+}
+
+.col-xl-4, .col-lg-6, .col-md-6 {
+  padding-right: 15px !important;
+  padding-left: 15px !important;
+  flex: 0 0 auto !important;
+}
+
+// Bootstrap кнопка "Загрузить"
+.btn-load {
+  background: $background-color !important;
+  border: 1px solid $logo-color !important;
+  color: $logo-color !important;
+  
+  &:hover {
+    background: $logo-color !important;
+    color: $background-color !important;
+    transform: translateY(-2px) !important;
+  }
+}
+
+// Хедер
+.navbar.bg-primary {
+  background: $background-color !important;
+}
+
+.btn-primary{
+    background-color: $logo-color;
+    color: $black;
+    border: none;
+    &:hover{
+        background-color: $background-color;
+        color: $logo-color;
+        transform: translateY(-2px) !important;
+    }
+}
+
+.navbar-brand {
+  display: flex !important;
+  align-items: center !important; 
+  height: auto !important;
+}
+
+.logo h4 {
+  margin: 0 !important; 
+  line-height: 1.2 !important;
+}
+
+.bg-light h2{
+  color: $background-color;
+  width: 100%;
+  
+}
+
+.bg-light{
+  background-color: $primary-color;
+}
+
